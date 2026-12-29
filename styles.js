@@ -1,0 +1,125 @@
+import { StyleSheet } from 'react-native';
+import { GREEN } from './constants';
+
+export const styles = StyleSheet.create({
+  flex: { flex: 1 },
+  screen: { flex: 1, backgroundColor: '#f4f6f5' },
+  pressed: { opacity: 0.7 },
+
+  // welcome screen
+  intro: { backgroundColor: GREEN, alignItems: 'center', justifyContent: 'center', zIndex: 100, elevation: 100 },
+  introLogo: { width: 170, height: 170, resizeMode: 'contain' },
+  introTitle: { marginTop: 8, fontSize: 32, fontWeight: '800', color: '#fff' },
+  introTagline: { marginTop: 6, fontSize: 15, color: 'rgba(255,255,255,0.85)' },
+
+  // map + floating controls
+  mapArea: { flex: 3 },
+  mapAreaBig: { flex: 5 },
+  overlay: { position: 'absolute', top: 0, left: 0, right: 0 },
+  searchRow: { flexDirection: 'row', gap: 6, marginHorizontal: 12, marginTop: 8, alignItems: 'center' },
+  searchBar: {
+    flex: 1, flexDirection: 'row', alignItems: 'center', paddingHorizontal: 12,
+    borderRadius: 16, backgroundColor: '#fff', elevation: 4,
+  },
+  searchIcon: { fontSize: 16, color: '#555' },
+  searchInput: { flex: 1, paddingVertical: 9, paddingHorizontal: 8, fontSize: 14 },
+  pill: { paddingHorizontal: 10, paddingVertical: 11, borderRadius: 16, backgroundColor: '#fff', elevation: 4 },
+  pillText: { fontSize: 13, fontWeight: '700', color: '#222' },
+  tabs: { flexDirection: 'row', gap: 6, paddingHorizontal: 12, paddingTop: 8 },
+  tab: {
+    flex: 1, alignItems: 'center', paddingVertical: 8, borderRadius: 20,
+    backgroundColor: 'rgba(255,255,255,0.95)', elevation: 3,
+  },
+  tabText: { fontSize: 12, fontWeight: '700', color: '#333' },
+  chip: { paddingHorizontal: 10, paddingVertical: 6, borderRadius: 16, backgroundColor: '#eef1ef' },
+  chipActive: { backgroundColor: GREEN },
+  segment: { flexDirection: 'row', borderRadius: 16, backgroundColor: '#eef1ef', overflow: 'hidden' },
+  segmentLight: { backgroundColor: '#eef1ef', elevation: 0 },
+  controlRow: { flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 16, paddingBottom: 8 },
+  weatherBar: {
+    marginHorizontal: 12, marginTop: 6, paddingHorizontal: 14, paddingVertical: 9, borderRadius: 16,
+    backgroundColor: '#fff', elevation: 4, gap: 2,
+  },
+  weatherLine: { flexDirection: 'row', alignItems: 'center', gap: 8 },
+  weatherMain: { fontSize: 17, fontWeight: '800', color: '#111' },
+  weatherDesc: { flex: 1, fontSize: 13, color: '#555' },
+  weatherCity: { fontSize: 12, color: '#777', maxWidth: 110 },
+  tipPill: {
+    flex: 1, paddingHorizontal: 10, paddingVertical: 6, borderRadius: 14, overflow: 'hidden',
+    backgroundColor: '#eef7f2', color: '#1b5e41', fontSize: 12, fontWeight: '600',
+  },
+  segmentItem: { paddingHorizontal: 9, paddingVertical: 6 },
+  chipText: { fontSize: 12, fontWeight: '700', color: '#333' },
+  pin: {
+    width: 34, height: 34, borderRadius: 17, alignItems: 'center', justifyContent: 'center',
+    borderWidth: 2, borderColor: '#fff', elevation: 4,
+  },
+  pinSelected: { width: 44, height: 44, borderRadius: 22, borderWidth: 3 },
+  pinIcon: { fontSize: 16 },
+  pinDot: {
+    position: 'absolute', top: 0, right: 0, width: 10, height: 10, borderRadius: 5,
+    backgroundColor: '#2ecc71', borderWidth: 1.5, borderColor: '#fff',
+  },
+  locateButton: {
+    position: 'absolute', right: 12, bottom: 34, width: 44, height: 44, borderRadius: 22,
+    backgroundColor: '#fff', alignItems: 'center', justifyContent: 'center', elevation: 4,
+  },
+  locateText: { fontSize: 24, color: GREEN },
+  zoomBox: {
+    position: 'absolute', right: 12, bottom: 90, width: 44, borderRadius: 22,
+    backgroundColor: '#fff', elevation: 4, overflow: 'hidden',
+  },
+  zoomButton: { height: 44, alignItems: 'center', justifyContent: 'center' },
+  zoomText: { fontSize: 26, fontWeight: '600', color: '#333', lineHeight: 30 },
+  zoomDivider: { height: 1, backgroundColor: '#e3e7e5' },
+
+  // bottom sheet
+  sheet: {
+    flex: 2, marginTop: -20, backgroundColor: '#fff', borderTopLeftRadius: 24,
+    borderTopRightRadius: 24, paddingTop: 8, overflow: 'hidden', elevation: 10,
+  },
+  sheetSmall: { flex: 1.1 },
+  handleArea: { alignItems: 'center', paddingTop: 2, paddingBottom: 10 },
+  handle: { width: 44, height: 5, borderRadius: 3, backgroundColor: '#c9cfcc' },
+  status: { padding: 10, textAlign: 'center', color: '#444' },
+  retry: { alignSelf: 'center', backgroundColor: GREEN, paddingHorizontal: 22, paddingVertical: 10, borderRadius: 20 },
+  item: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 8, paddingHorizontal: 16 },
+  thumb: { width: 60, height: 60, borderRadius: 12 },
+  itemText: { flex: 1, gap: 2 },
+  itemTitle: { fontSize: 16, fontWeight: '700', color: '#111' },
+  skeleton: { backgroundColor: '#e1e5e3', borderRadius: 8 },
+  noPhoto: { backgroundColor: '#eef1ef', alignItems: 'center', justifyContent: 'center' },
+  noPhotoIcon: { fontSize: 26 },
+
+  // detail card
+  card: { padding: 16, gap: 8 },
+  hero: { height: 170, borderRadius: 18, overflow: 'hidden', backgroundColor: '#eef1ef' },
+  heroTop: { position: 'absolute', top: 10, left: 10 },
+  heart: {
+    position: 'absolute', top: 8, right: 8, width: 38, height: 38, borderRadius: 19,
+    backgroundColor: 'rgba(255,255,255,0.92)', alignItems: 'center', justifyContent: 'center',
+  },
+  heartText: { fontSize: 20 },
+  heroShade: { position: 'absolute', left: 0, right: 0, bottom: 0, padding: 12, backgroundColor: 'rgba(0,0,0,0.5)', gap: 2 },
+  heroTitle: { fontSize: 19, fontWeight: '800', color: '#fff' },
+  line: { color: '#333', lineHeight: 20 },
+  routeInfo: { fontSize: 15, fontWeight: '700', color: '#1a73e8' },
+  errorText: { color: '#b3261e', fontSize: 13 },
+  actions: { flexDirection: 'row', gap: 6, marginTop: 4 },
+  action: { flex: 1, alignItems: 'center', paddingVertical: 8, borderRadius: 14, backgroundColor: '#eef7f2' },
+  actionIcon: { fontSize: 22 },
+  actionLabel: { fontSize: 11, fontWeight: '700', color: GREEN, marginTop: 2 },
+  row: { flexDirection: 'row', gap: 8, marginTop: 4 },
+  button: { backgroundColor: GREEN, padding: 13, borderRadius: 12, alignItems: 'center' },
+  gray: { backgroundColor: '#e6e9e7', paddingHorizontal: 22 },
+
+  stars: { color: '#f5a623', fontSize: 15 },
+  ratingNumber: { color: '#444', fontWeight: '600' },
+  badge: { alignSelf: 'flex-start', paddingHorizontal: 10, paddingVertical: 3, borderRadius: 10, fontWeight: '700', fontSize: 12, overflow: 'hidden' },
+  badgeOpen: { backgroundColor: '#dff5e8', color: '#1b7a45' },
+  badgeClosed: { backgroundColor: '#fde3e1', color: '#b3261e' },
+  muted: { color: '#666', fontSize: 13 },
+  mutedLight: { color: 'rgba(255,255,255,0.85)', fontSize: 13 },
+  white: { color: '#fff', fontWeight: '700' },
+  dark: { color: '#222', fontWeight: '600' },
+});
